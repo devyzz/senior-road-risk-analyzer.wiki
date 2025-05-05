@@ -1,1 +1,3 @@
-Welcome to the senior-road-risk-analyzer wiki!
+## 📁 회의록 모음
+- [[회의록 2025-04-29]]
+- [[회의록 2025-04-25]]
